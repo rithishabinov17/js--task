@@ -1,0 +1,65 @@
+Calculator task:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #input{
+        text-align: right;
+    }
+</style>
+<body>
+    <input type="text" id="input" placeholder="Enter something"><br><br>
+    <button onclick="dis('1')">1</button>
+    <button onclick="dis('2')">2</button>
+     <button onclick="dis('3')">3</button>
+     <br>
+     
+      <button onclick="dis('4')">4</button>
+    <button onclick="dis('5')">5</button>
+    <button onclick="dis('6')">6</button>
+<br>
+ <button onclick="dis('7')">7</button>
+    <button onclick="dis('8')">8</button>
+     <button onclick="dis('9')">9</button>
+     <br>
+    <button onclick="dis('0')">0</button>
+    <button onclick="dis('+')">+</button>
+    <button onclick="dis('/')">/</button>
+    
+    
+    
+    <br>
+     <button onclick="dis('-')">-</button>
+    <button onclick="dis('*')">*</button>
+     <button onclick="dis('%')">%</button>
+    <br>
+    <button onclick="eq('=')">=</button>
+    <button onclick="clr()">clr</button>
+    <button onclick="del()">del</button>
+    <script>
+       function dis(val){
+           document.getElementById("input").value+=val;
+           
+       }
+       
+         function eq(){
+              let x = document.getElementById("input").value;
+              document.getElementById("input").value = eval(x);
+         }
+         function clr(){
+              document.getElementById("input").value = "";
+         }
+         function del(){
+              let x = document.getElementById("input").value;
+              document.getElementById("input").value = x.slice(0,-1);
+         }
+
+    </script>
+
+</body>
+</html>
+
